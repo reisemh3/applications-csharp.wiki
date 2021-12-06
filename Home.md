@@ -1,4 +1,3 @@
-**Welcome to the applications-GCFA INSTA wiki!**
+![](https://cfa-insta.fr/wp-content/uploads/2020/08/CFA-INSTA-logo-footer.png)
 ***
-[Banner CFA INSTA]()
-
+**Welcome to the applications-GCFA INSTA wiki!**
